@@ -1,7 +1,7 @@
 ## Vad har jag gjort?
 ### 2018-03-15
  - Jag har kommit på min idé (en webbshop)
-  - Jag har skrivit ner alla komponenter som sidan ska innehålla (användare, kläder, osv.)
+ - Jag har skrivit ner alla komponenter som sidan ska innehålla (användare, kläder, osv.)
  - Jag har skissat 2/3 av mina sidors gränssnitt
  - Jag har kopplat projektet till Github (forkat och laddad ner)
 

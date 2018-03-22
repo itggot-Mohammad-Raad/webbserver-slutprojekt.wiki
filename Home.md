@@ -1,1 +1,1 @@
-Welcome to the webbserver-slutprojekt wiki!
+Welcome to the webshop "F4U" webserver project wiki!

@@ -4,13 +4,25 @@
  - Jag har skrivit ner alla komponenter som sidan ska innehålla (användare, kläder, osv.)
  - Jag har skissat 2/3 av mina sidors gränssnitt
  - Jag har kopplat projektet till Github (forkat och laddad ner)
+### 2018-03-22
+ - Jag har delvis gjort klart mina ER-diagram för databas och sekvensdiagram, men förbättringsmöjligheter kvarstår då jag inte greppade sekvensdiagram konceptet tillräckligt bra för att göra det snyggt.
+ - Jag har gjort klart gränssnitten för samtliga sidor
+ - Jag har set-up vagrant och gitignora m.h.a. handledare
+ - Jag har skapat projektfilerna som behövs för projektet
 
 ## Vad var svårt/ Vad hade jag problem med?
 ### 2018-03-15
  - Har inte stött på några specifika problem än förutom lite bekymmer att skissa gränssnitten, men det som jag har nu funkar för övrigt.
+### 2018-03-22
+ - Jag hade problem med att slutföra sekvensdiagram och även lite problem med ER-diagram (flera till flera osv). Jag har inte kommit tillräckligt långt in projektet för att stöta på riktiga problem.
 
 ## Vad ska jag göra nästa gång?
 ### 2018-03-15
  - Jag ska göra klart gränssnitten för samtliga sidor
  - Göra ER-diagram samt sekvens-diagram
  - Börja skriva lite med HTML, slim
+### 2018-03-22
+ - Jag ska skapa databaserna
+ - Jag ska börja koda på sidorna
+ - Jag ska förbättra mina ER-diagram och sekvensdiagram (måste implementera bland annat hacking-proof)
+ - Jag ska börja skriva kod för app.rb och göra anslutningar med databsen, få fram grunderna för sidan helt enkelt (kommer inte att tänka på gränssnitt de kommande lektionerna)

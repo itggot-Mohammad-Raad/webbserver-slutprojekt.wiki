@@ -9,12 +9,16 @@
  - Jag har gjort klart gränssnitten för samtliga sidor
  - Jag har set-up vagrant och gitignora m.h.a. handledare
  - Jag har skapat projektfilerna som behövs för projektet
+### 2018-03-29
+ - Sjuk
 
 ## Vad var svårt/ Vad hade jag problem med?
 ### 2018-03-15
  - Har inte stött på några specifika problem än förutom lite bekymmer att skissa gränssnitten, men det som jag har nu funkar för övrigt.
 ### 2018-03-22
  - Jag hade problem med att slutföra sekvensdiagram och även lite problem med ER-diagram (flera till flera osv). Jag har inte kommit tillräckligt långt in projektet för att stöta på riktiga problem.
+### 2018-03-29
+ - Sjuk
 
 ## Vad ska jag göra nästa gång?
 ### 2018-03-15
@@ -26,3 +30,5 @@
  - Jag ska börja koda på sidorna
  - Jag ska förbättra mina ER-diagram och sekvensdiagram (måste implementera bland annat hacking-proof)
  - Jag ska börja skriva kod för app.rb och göra anslutningar med databsen, få fram grunderna för sidan helt enkelt (kommer inte att tänka på gränssnitt de kommande lektionerna)
+### 2018-03-29
+ - Sjuk

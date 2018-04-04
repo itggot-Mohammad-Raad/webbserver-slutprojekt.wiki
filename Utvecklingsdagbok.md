@@ -15,6 +15,7 @@
  - Har gjort alla vyer
  - Har färdigställt mina diagram (ER och SEKVENS)
  - Har gjort projektbeskrivningen på Classroom
+- Jag har gjort klart databasen
 
 ## Vad var svårt/ Vad hade jag problem med?
 ### 2018-03-15

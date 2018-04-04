@@ -11,14 +11,21 @@
  - Jag har skapat projektfilerna som behövs för projektet
 ### 2018-03-29
  - Sjuk
+### 2018-04-04
+ - Har gjort alla vyer
+ - Har färdigställt mina diagram (ER och SEKVENS)
+ - Har gjort projektbeskrivningen på Classroom
 
 ## Vad var svårt/ Vad hade jag problem med?
 ### 2018-03-15
  - Har inte stött på några specifika problem än förutom lite bekymmer att skissa gränssnitten, men det som jag har nu funkar för övrigt.
 ### 2018-03-22
- - Jag hade problem med att slutföra sekvensdiagram och även lite problem med ER-diagram (flera till flera osv). Jag har inte kommit tillräckligt långt in projektet för att stöta på riktiga problem.
+ - Jag hade problem med att slutföra sekvensdiagram och även lite problem med ER-diagram (flera till flera osv). Jag har inte kommit tillräckligt långt in projektet för att stöta på riktiga problem. 
 ### 2018-03-29
  - Sjuk
+### 2018-04-04
+ - Sekvensdiagramen var kluriga att lösa, jag är lite orolig hur dem faktiskt ska vara strukturellt
+ - Jag är lite osäker med vyerna jag fastställt och funderar på lite problem som kommer att uppstå (hur jag ska signalera att en produkt är sparad SAMT om jag ens ska göra att man kan spara sina "köp" på isn profil; Jag tror även att det kommer att uppstå problem med att visa användarnamnet på skärmen när man är utloggad).
 
 ## Vad ska jag göra nästa gång?
 ### 2018-03-15
@@ -32,3 +39,5 @@
  - Jag ska börja skriva kod för app.rb och göra anslutningar med databsen, få fram grunderna för sidan helt enkelt (kommer inte att tänka på gränssnitt de kommande lektionerna)
 ### 2018-03-29
  - Sjuk
+### 2018-04-04
+ - Jag ska koda layout lite smått samt börja med sessions och skapa hela filstrukturen med alla mina sidor

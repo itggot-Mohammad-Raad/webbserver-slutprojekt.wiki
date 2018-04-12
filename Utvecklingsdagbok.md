@@ -15,7 +15,11 @@
  - Har gjort alla vyer
  - Har färdigställt mina diagram (ER och SEKVENS)
  - Har gjort projektbeskrivningen på Classroom
-- Jag har gjort klart databasen
+ - Jag har gjort klart databasen
+### 2018-04-12
+ - Har börjat skriva slim-kod i vyerna samt ruby-kod
+ - Har ändrat och kodat i källkoden
+ - Har skapat en ny tabell i databasen för flera till flera relationen
 
 ## Vad var svårt/ Vad hade jag problem med?
 ### 2018-03-15
@@ -27,6 +31,8 @@
 ### 2018-04-04
  - Sekvensdiagramen var kluriga att lösa, jag är lite orolig hur dem faktiskt ska vara strukturellt
  - Jag är lite osäker med vyerna jag fastställt och funderar på lite problem som kommer att uppstå (hur jag ska signalera att en produkt är sparad SAMT om jag ens ska göra att man kan spara sina "köp" på isn profil; Jag tror även att det kommer att uppstå problem med att visa användarnamnet på skärmen när man är utloggad).
+### 2018-04-12
+ - Mitt största problem just nu är hur jag ska rada upp alla produkter vid start, kunna göra så att funktionen SPARA PRODUKT blir funktionerlig (lol), och sedan återstår problemet att ha en dynamisk sida för att visa en produkt (minns inte alls hur det funkade)
 
 ## Vad ska jag göra nästa gång?
 ### 2018-03-15
@@ -42,3 +48,5 @@
  - Sjuk
 ### 2018-04-04
  - Jag ska koda layout lite smått samt börja med sessions och skapa hela filstrukturen med alla mina sidor
+### 2018-04-12
+ - Ska fortsätta koda och måste sedan börja med säkerhetskodningen, sedan även fixa gränssnitt så att man kan se någonting

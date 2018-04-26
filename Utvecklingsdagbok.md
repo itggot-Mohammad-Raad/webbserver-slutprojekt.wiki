@@ -24,6 +24,10 @@
  - Har skrivit ruby-kod för många till många relationer
  - Har gjort att man kan se favoriteserade produkter på sin profil
  - Jag har förbättrat vyerna
+### 2018-04-26
+ - Jag har förbättrat koden till en snyggare flera till flera relation samt gjort att man kan favoritesera flera produkter och radera dem utan problem (sidan krashade innan pga av att fel information skickades genom delete formuläret).
+ - Jag har förbättrat vyerna till Google materialize, är inte klar än med det men har tagit bort de flesta sidornas ordinarie slimkod (html) och ersatt dem med materialize html indelning.
+ - Jag har försökt förbättra koden då variabler hade felaktiga namn som var förvirrande för kodläsaren; det är löst nu dock.
 
 ## Vad var svårt/ Vad hade jag problem med?
 ### 2018-03-15
@@ -40,6 +44,9 @@
 ### 2018-04-19
  - Jag hade problem med flera till flera relationerna då jag fick ut fel listor av databserna (jag fick tomma arrays osv), jag löste problemet genom att sätta villkor som gjorde att man någonting i vyerna inte visades (och skrev ut "du har inga favoriter", exempelvis.)
  - Jag hade även problem med att skriva ut saker i vyerna, detta löste jag genom indenteringar, lär mig fortfarande slim så därför var det problematiskt när inte jag fick ut något pga missplacering av kod.
+### 2018-04-26
+ - Jag hade problem med att lösa krasher av sinatra då jag hade fel variabel namn
+ - Jag hade det svårt med materialize och omskrivning av hela koden från min ordinarie slimkod till en indelning av boxar för materialize css.
 
 ## Vad ska jag göra nästa gång?
 ### 2018-03-15
@@ -59,3 +66,5 @@
  - Ska fortsätta koda och måste sedan börja med säkerhetskodningen, sedan även fixa gränssnitt så att man kan se någonting.
 ### 2018-04-19
  - Nästa gång ska jag förbättra min kod så att jag kan spara flera objekt som sedan ska kunna skrivas ut på profilen; jag tror även jag ska göra om vyerna till ett snyggare och stilrenare format som är enklare att navigera igenom.
+### 2018-04-26
+ - Nästa gång ska jag fortsätta med css samt försöka göra min rubykod mer modulär (dela upp till olika funktioner som ska köras lite här och var; detta kommer hjälpa kod läsaren (mina handlerdare) samt utvecklaren (mig eller någon anna som vill fortsätta utveckla backend).

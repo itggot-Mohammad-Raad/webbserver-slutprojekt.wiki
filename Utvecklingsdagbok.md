@@ -20,6 +20,10 @@
  - Har börjat skriva slim-kod i vyerna samt ruby-kod
  - Har ändrat och kodat i källkoden
  - Har skapat en ny tabell i databasen för flera till flera relationen
+### 2018-04-19
+ - Har skrivit ruby-kod för många till många relationer
+ - Har gjort att man kan se favoriteserade produkter på sin profil
+ - Jag har förbättrat vyerna
 
 ## Vad var svårt/ Vad hade jag problem med?
 ### 2018-03-15
@@ -33,6 +37,9 @@
  - Jag är lite osäker med vyerna jag fastställt och funderar på lite problem som kommer att uppstå (hur jag ska signalera att en produkt är sparad SAMT om jag ens ska göra att man kan spara sina "köp" på isn profil; Jag tror även att det kommer att uppstå problem med att visa användarnamnet på skärmen när man är utloggad).
 ### 2018-04-12
  - Mitt största problem just nu är hur jag ska rada upp alla produkter vid start, kunna göra så att funktionen SPARA PRODUKT blir funktionerlig (lol), och sedan återstår problemet att ha en dynamisk sida för att visa en produkt (minns inte alls hur det funkade)
+### 2018-04-19
+ - Jag hade problem med flera till flera relationerna då jag fick ut fel listor av databserna (jag fick tomma arrays osv), jag löste problemet genom att sätta villkor som gjorde att man någonting i vyerna inte visades (och skrev ut "du har inga favoriter", exempelvis.)
+ - Jag hade även problem med att skriva ut saker i vyerna, detta löste jag genom indenteringar, lär mig fortfarande slim så därför var det problematiskt när inte jag fick ut något pga missplacering av kod.
 
 ## Vad ska jag göra nästa gång?
 ### 2018-03-15
@@ -49,4 +56,6 @@
 ### 2018-04-04
  - Jag ska koda layout lite smått samt börja med sessions och skapa hela filstrukturen med alla mina sidor
 ### 2018-04-12
- - Ska fortsätta koda och måste sedan börja med säkerhetskodningen, sedan även fixa gränssnitt så att man kan se någonting
+ - Ska fortsätta koda och måste sedan börja med säkerhetskodningen, sedan även fixa gränssnitt så att man kan se någonting.
+### 2018-04-19
+ - Nästa gång ska jag förbättra min kod så att jag kan spara flera objekt som sedan ska kunna skrivas ut på profilen; jag tror även jag ska göra om vyerna till ett snyggare och stilrenare format som är enklare att navigera igenom.
